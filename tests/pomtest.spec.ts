@@ -19,5 +19,7 @@ test('User can login, add a product to the cart' ,async ({page})=>{
 
     const cartPage = new CartPage(page);
     await cartPage.checkProductInCart("Samsung galaxy s6");
+    //adding one more line 
+   
 
 });
