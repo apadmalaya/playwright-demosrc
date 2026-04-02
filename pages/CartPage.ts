@@ -24,13 +24,12 @@ export class CartPage
             {
                 console.log(productName +"is found");
                 return true;
-
-                
+             
             }
         }
         console.log("Not found");
         return false;
-
+       //need to handle more functions
      }
 
 }
